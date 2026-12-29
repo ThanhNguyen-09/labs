@@ -10,7 +10,7 @@ Thực hiện các bước dưới đây để chuẩn bị môi trường trư�
 
 1. Clone dự án từ GitHub
 
-* Mở terminal và clone repository: git clone https://github.com/nguyennt-fpt/ecs-fargate-microserviecs
+* Mở terminal và clone repository: git clone https://github.com/ThanhNguyen-09/ecs-fargate-microserviecs
 
 * Bên trong thư mục dự án, bạn sẽ tìm thấy hai thành phần chính:
     * getting-started-app/ – mã nguồn được sử dụng để build Docker container

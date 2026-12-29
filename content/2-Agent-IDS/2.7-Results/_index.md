@@ -7,7 +7,7 @@ pre : " <b> 2.7. </b> "
 ---
 
 Final run: 2026-11-03, prompt **v4**, test split (147 requests: 76 attacks / 71 benign), 5 runs per mode. 95% confidence
-intervals in brackets. Raw CSVs: [benchmark/results/](https://github.com/nguyennt-fpt/agent-ids/tree/master/benchmark/results).
+intervals in brackets. Raw CSVs: [benchmark/results/](https://github.com/ThanhNguyen-09/agent-ids/tree/master/benchmark/results).
 
 ### 1. Main table
 

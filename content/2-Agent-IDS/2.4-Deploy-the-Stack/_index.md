@@ -68,7 +68,7 @@ sudo apt update && sudo apt upgrade -y
 ### Step 4 — Get the code onto the instance
 
 ```bash
-git clone https://github.com/nguyennt-fpt/agent-ids.git ~/agent-ids
+git clone https://github.com/ThanhNguyen-09/agent-ids.git ~/agent-ids
 cd ~/agent-ids
 ```
 

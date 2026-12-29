@@ -10,7 +10,7 @@ Follow the steps below to prepare your environment before deploying the infrastr
 
 1. Clone the project from GitHub
 
-* Open your terminal and clone the repository: git clone https://github.com/nguyennt-fpt/ecs-fargate-microserviecs
+* Open your terminal and clone the repository: git clone https://github.com/ThanhNguyen-09/ecs-fargate-microserviecs
 
 * Inside the project folder, you will find two main components:
     * getting-started-app/ – the source code used to build the Docker container
